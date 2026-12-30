@@ -1,7 +1,3 @@
----
-date created: Wednesday, December 30th 2026, 2:45:23 pm
-date modified: Wednesday, December 30th 2026, 2:45:46 pm
----
 # dotfiles
 
 My Linux configuration, managed with [GNU stow](https://www.gnu.org/software/stow/).
