@@ -1,0 +1,7 @@
+[shell]
+font_family = "SF Pro Text"
+polkit_agent = true
+
+[location]
+latitude = 5.4141
+longitude = 100.3288

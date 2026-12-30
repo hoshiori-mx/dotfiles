@@ -1,0 +1,10 @@
+# Auto-generated / machine-specific (rewritten by apps at runtime)
+umbriel/.config/umbriel/outputs.toml
+fish/.config/fish/fish_variables
+
+# General junk
+*.log
+*.bak
+*~
+.DS_Store
+Thumbs.db

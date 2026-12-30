@@ -1,0 +1,22 @@
+# Noctalia user templates (dotfile-managed; settings.toml is GUI-managed).
+# Docs: https://docs.noctalia.dev/noctalia/v5.2.1/theming/app-theming/
+
+# Semantic colors that Material You palettes don't include.
+# blend = false keeps these hues stable regardless of wallpaper.
+[theme.templates.custom_colors.warning]
+color = "#e8b06e"
+blend = false
+
+[theme.templates.custom_colors.added]
+color = "#92c98d"
+blend = false
+
+[theme.templates.custom_colors.modified]
+color = "#a78bda"
+blend = false
+
+# Neovim: renders the palette into a Lua file that nvim's colorscheme module
+# (lua/noctalia) loads and watches for live reloads.
+[theme.templates.user.noctalia-nvim]
+input_path = "$XDG_CONFIG_HOME/noctalia/templates/noctalia-nvim.lua"
+output_path = "$XDG_CONFIG_HOME/noctalia/nvim-palette.lua"
