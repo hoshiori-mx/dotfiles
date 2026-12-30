@@ -1,6 +1,12 @@
+---
+date created: Wednesday, December 30th 2026, 2:45:23 pm
+date modified: Wednesday, December 30th 2026, 2:45:46 pm
+---
 # dotfiles
 
 My Linux configuration, managed with [GNU stow](https://www.gnu.org/software/stow/).
+
+![desktop](assets/desktop.png)
 
 ## Contents
 
@@ -37,7 +43,3 @@ stow -t ~ nvim
   periodically and commit the changes you want to keep.
 - If you move or delete this repo, the symlinks in `~/.config` break until you
   re-stow.
-
-## Screenshots
-
-_(add screenshots of the rice here — terminal, bar, wallpaper)_
