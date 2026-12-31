@@ -4,4 +4,8 @@
 # "all" deploys every package defined in global.toml. You can list
 # individual packages or group names instead, e.g.:
 #   packages = ["nvim", "kitty", "fish"]
+#
+# Note: dotter manages exactly what is listed here. Switching to a subset
+# removes the symlinks of packages not in the list; add them back and
+# deploy again to restore them.
 packages = ["all"]
