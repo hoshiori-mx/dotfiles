@@ -8,6 +8,7 @@ configs/fish/fish_variables
 .dotter/cache.toml
 
 # General junk
+__pycache__/
 *.log
 *.bak
 *~
