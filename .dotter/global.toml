@@ -1,0 +1,39 @@
+# Dotter configuration — maps repo files to their home targets.
+#
+# Machine-local package selection lives in .dotter/local.toml (gitignored;
+# see local.toml.example). Run `dotter deploy --dry-run` to preview,
+# `dotter deploy` to apply.
+
+[settings]
+default_target_type = "symbolic"
+
+# Deploy every package. Add/remove names here to change what "all" means.
+[all]
+depends = ["nvim", "noctalia", "umbriel", "luciole", "kitty", "starship", "fish", "mpv", "fastfetch"]
+
+[nvim.files]
+"configs/nvim" = "~/.config/nvim"
+
+[noctalia.files]
+"configs/noctalia" = "~/.config/noctalia"
+
+[umbriel.files]
+"configs/umbriel" = "~/.config/umbriel"
+
+[luciole.files]
+"configs/luciole" = "~/.config/luciole"
+
+[kitty.files]
+"configs/kitty" = "~/.config/kitty"
+
+[starship.files]
+"configs/starship/starship.toml" = "~/.config/starship.toml"
+
+[fish.files]
+"configs/fish" = "~/.config/fish"
+
+[mpv.files]
+"configs/mpv" = "~/.config/mpv"
+
+[fastfetch.files]
+"configs/fastfetch" = "~/.config/fastfetch"

@@ -1,0 +1,7 @@
+# Machine-local package selection — copy this file to .dotter/local.toml
+# (gitignored) and edit the list for the machine you're on.
+#
+# "all" deploys every package defined in global.toml. You can list
+# individual packages or group names instead, e.g.:
+#   packages = ["nvim", "kitty", "fish"]
+packages = ["all"]

@@ -1,6 +1,11 @@
 # Auto-generated / machine-specific (rewritten by apps at runtime)
-umbriel/.config/umbriel/outputs.toml
-fish/.config/fish/fish_variables
+configs/umbriel/outputs.toml
+configs/fish/fish_variables
+
+# Dotter machine-local config + cache (local.toml is derived per-machine)
+.dotter/local.toml
+.dotter/cache/
+.dotter/cache.toml
 
 # General junk
 *.log

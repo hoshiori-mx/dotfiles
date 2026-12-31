@@ -1,6 +1,6 @@
 # dotfiles
 
-My Linux configuration, managed with [GNU stow](https://www.gnu.org/software/stow/).
+My Linux configuration, managed with [dotter](https://github.com/SuperCuber/dotter).
 
 ![desktop](assets/desktop.png)
 
@@ -18,6 +18,15 @@ My Linux configuration, managed with [GNU stow](https://www.gnu.org/software/sto
 | `mpv`      | Media player config + audio passthrough script  |
 | `fastfetch`| System info display (random wallpaper logos)    |
 
+## Repository layout
+
+| Path | Description |
+| ---- | ----------- |
+| `.dotter/global.toml` | Package definitions and symlink targets |
+| `.dotter/local.toml` | Machine-local package selection (gitignored) |
+| `configs/` | All application configs, deployed by dotter |
+| `assets/` | README images |
+
 ## Install
 
 ```bash
@@ -26,18 +35,16 @@ cd ~/dotfiles
 ./install.sh
 ```
 
-Or stow individual packages:
-
-```bash
-cd ~/dotfiles
-stow -t ~ nvim
-```
+`install.sh` checks for dotter, creates `.dotter/local.toml` from the example,
+then runs a dry-run deploy followed by the real one. To deploy only some
+packages, edit `.dotter/local.toml` (e.g. `packages = ["nvim", "kitty"]`) and
+run `dotter deploy`.
 
 ## Notes
 
-- `umbriel/.../outputs.toml` (monitor layout) and `fish/.../fish_variables` are
-  gitignored — they're auto-generated and machine-specific.
+- `configs/umbriel/outputs.toml` (monitor layout) and `configs/fish/fish_variables`
+  are gitignored — they're auto-generated and machine-specific.
 - Some apps rewrite their config files at runtime. Check `git status`
   periodically and commit the changes you want to keep.
 - If you move or delete this repo, the symlinks in `~/.config` break until you
-  re-stow.
+  re-run `dotter deploy`.
