@@ -15,6 +15,8 @@ My Linux configuration, managed with [GNU stow](https://www.gnu.org/software/sto
 | `kitty`    | Kitty terminal config, themes, helper scripts   |
 | `starship` | Starship prompt config                          |
 | `fish`     | Fish shell config                               |
+| `mpv`      | Media player config + audio passthrough script  |
+| `fastfetch`| System info display (random wallpaper logos)    |
 
 ## Install
 

@@ -15,7 +15,7 @@ if ! command -v stow >/dev/null 2>&1; then
     exit 1
 fi
 
-for pkg in nvim noctalia umbriel luciole kitty starship fish; do
+for pkg in nvim noctalia umbriel luciole kitty starship fish mpv fastfetch; do
     stow -t "$HOME" "$pkg"
     echo "  stowed: $pkg"
 done
